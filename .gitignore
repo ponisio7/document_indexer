@@ -43,3 +43,7 @@ chroma_data/
 # OS
 .DS_Store
 Thumbs.dbentorno/
+data/
+documentos_*.json
+Instalación
+*_duplicado.py
