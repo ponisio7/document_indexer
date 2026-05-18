@@ -3,7 +3,8 @@ entorno/
 venv/
 env/
 .venv/
-ENV/ 
+ENV/
+document_indexer/ 
 
 # Base de datos
 *.db
@@ -43,6 +44,7 @@ chroma_data/
 # OS
 .DS_Store
 Thumbs.dbentorno/
+<<<<<<< HEAD
 data/
 documentos_*.json
 Instalación
@@ -55,3 +57,8 @@ data/
 documentos_*.json
 Instalación
 *_duplicado.py
+=======
+documentos_*.json
+data/
+Instalación
+>>>>>>> 5b7033f (Actualizar .gitignore)
