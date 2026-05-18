@@ -3,8 +3,13 @@ entorno/
 venv/
 env/
 .venv/
+<<<<<<< HEAD
 ENV/
 document_indexer/ 
+=======
+ENV/ 
+limpia/
+>>>>>>> 3fd552a (Agregar manual de usuario en CHM)
 
 # Base de datos
 *.db
