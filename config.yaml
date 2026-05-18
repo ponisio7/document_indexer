@@ -1,0 +1,38 @@
+scanner:
+  ignore_dirs:
+    - .git
+    - venv
+    - __pycache__
+    - lib
+    - libs
+    - bin
+    - include
+    - node_modules
+    - site-packages
+    - dist
+    - build
+    - .pytest_cache
+    - .mypy_cache
+    - __pycache__
+    - logs
+    - temp
+    - tmp
+    - cache
+
+extensions:
+  documentos:
+    - .pdf
+    - .doc
+    - .docx
+    - .txt
+    - .rtf
+  imagenes:
+    - .jpg
+    - .png
+    - .tiff
+  hojas_calculo:
+    - .xls
+    - .xlsx
+  presentaciones:
+    - .ppt
+    - .pptx

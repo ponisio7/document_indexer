@@ -1,0 +1,19 @@
+# Crear entorno virtual
+python -m venv entornito
+source entornito/bin/activate  # Linux/Mac
+# o
+entornito\Scripts\activate  # Windows
+
+# Instalar dependencias
+pip install -r requirements.txt
+
+# Configurar API key de DeepSeek
+export DEEPSEEK_API_KEY="sk-326def54854d4fafb0456a01e94f3ac8"
+
+# Ejecutar la aplicación
+python gui.py
+
+# O modo CLI
+python indexer.py scan ~/Documentos
+python indexer.py search "factura"
+python indexer.py stats

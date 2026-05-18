@@ -1,0 +1,49 @@
+📁document_indexer/
+├── indexer.py                     # Punto de entrada principal (CLI). Coordina la lógica de negocio y los módulos.
+├── gui.py                           # Interfaz gráfica (PyQt6). Gestión de ventanas, tablas y visualización de datos.
+├── 📁gui/
+│   ├── __init__.py
+│   ├── main_window.py             # Ventana principal (DocumentIndexerGUI)
+│   ├── models.py                  # Modelos de datos (DocumentTableModel)
+│   ├── threads.py                 # Hilos de trabajo (ScanThread, IntegrityCheckThread, etc.)
+│   ├── 📁dialogs/                   # Diálogos modulares
+│   │   ├── __init__.py
+│   │   ├── integrity_dialog.py    # IntegrityDialog
+│   │   ├── date_dialog.py         # DateDocumentsDialog
+│   │   ├── config_dialog.py       # Configuración
+│   │   ├── reclassify_dialog.py   # Reclasificación
+│   │   └── rag_chat.py            # chat inteligente
+│   ├── 📁widgets/                   # Widgets reutilizables
+│   │   ├── __init__.py
+│   │   ├── document_table.py         # Tabla de documentos
+│   │   ├── search_bar.py             # Barra de búsqueda avanzada
+│   │   ├── category_stats.py         # Estadísticas por categoría
+│   │   ├── priority_widget.py        # Documentos prioritarios
+│   │   ├── keywords_tab.py           # Nube de tags/palabras clave
+│   │   ├── tasks_widget.py           # Lista de tareas pendientes
+│   │   ├── editor_widget.py          # Editor Markdown mejorado
+│   │   ├── graph_widget.py           # Visualizador de grafo (pyvis)
+│   │   ├── rag_chat.py               # Chat RAG con DeepSeek
+│   │   ├── tags_widget.py            # Panel de tags interactivo
+│   │   └── kanban_widget.py          # Tablero Kanban (nuevo)
+│   └── utils.py                   # Utilidades y logging
+├── database.py                    # Capa de persistencia. SQLite + FTS5 para búsqueda de texto completo y gestión de hilos.
+├── config.py                      # Configuración central. Gestión de API Keys (DeepSeek), categorías y rutas de escaneo.
+├── scanner.py                     # Motor de escaneo. Orquestador que une extracción, clasificación y guardado en BD.
+├── extractor.py                   # Procesador de archivos. Extrae texto de PDF, DOCX, imágenes (OCR) y texto plano.
+├── classifier.py                  # Integración con IA. Clasificación, resúmenes y extracción de fechas mediante DeepSeek.
+├── search.py                      # Motor de consultas. Búsquedas avanzadas por contenido, metadatos y longitud.
+├── integrity.py                   # Módulo de mantenimiento. Verificación de archivos y recuperación desde la papelera.
+├── check_dependencies.py          # Script de utilidad. Verifica e instala las librerías necesarias del sistema.
+├── main.py                        # Script alternativo de ejecución o pruebas rápidas.
+├── index.db                       # Base de datos SQLite (generada automáticamente tras el primer escaneo).
+├── 📁logs/                          # Directorio de trazabilidad.
+│   └── monitor.log                # Log unificado con eventos del sistema, errores y debug.
+├── 📁resources/                     # Recursos estáticos.
+│    ├── styles.qss                # Hojas de estilo CSS para la personalización de la interfaz Qt.
+│    └── icons/                    # Activos visuales (iconos de aplicación y botones).
+├── embeddings.py                  # Nuevo: Gestión de embeddings y ChromaDB
+├── scanner_v2.py                  # Nuevo: Pipeline mejorado con embeddings
+└── watcher.py                     # Pequeñas modificaciones
+
+

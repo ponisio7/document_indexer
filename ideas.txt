@@ -1,0 +1,7 @@
+me das algunas ideas:
+1. revisa todos los documentos de la computadora y almacena referencias de ubicación, 
+palabras claves del archivo revisado, SIN MOVER ARCHIVOS, solo usa una DB, y que pueda organizar archivos por: 
+'ideas pendientes de terminar', 'ideas que pueden generar ingresos', etc.
+Cree una especie de indice: que te permita ver archivos importantes a los que ponerle atención, sea por una fecha de cita, 
+que la IA considere que debe revisar porque es una idea potencial, sea que pueda generar dinero, etc.
+ademas que la IA genere sugerencia.
